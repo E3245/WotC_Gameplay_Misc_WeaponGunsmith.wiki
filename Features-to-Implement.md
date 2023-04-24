@@ -1,6 +1,6 @@
 - Ability to color parts separately.
 - Non-Tintable Camo support.
 - Physics support on attachments.
-- Allow receivers to change the localization on the categories in the gunsmith menu. Certain receivers like the M14, Marlin 336, M1014 in MW2(022) have special categories.
+- Allow receivers to change the localization on the categories in the gunsmith menu. Certain receivers like the M14, Marlin 336, M1014 in MW2(022) have special categories. ✔️ [DONE]
 - Fix double additive problem on Shotgun/Sniper animations.
 - Fix issue where init'ing UIArmory_WeaponUpgrade doesn't show the button, but swapping weapons does (Mod Everything Reloaded issue).
