@@ -1,5 +1,8 @@
 This is a setup tutorial in the editor on how to make a weapon work with the gunsmith system.
 
+# Prerequisites
+You will need to either compile the gunsmith mod or copy the Mod directory the Steam Workshop folder, `steamapps\workshop\content\268500\2955558771\`. You will also to copy the mod's `\Script` folder to the SDK's `\Script` folder.
+
 # Setting Up the Meshes
 In Blender or other 3d program, you must have all the of the parts separated and with a root bone. All parts means **ALL PARTS** (Receiver, Barrel, Handguard, etc.). I would recommend against having skeletal meshes with offsets (like the base X2/WotC weapons) if you plan on expanding the mod later or allowing other mods to add to your weapon.
 
